@@ -3,14 +3,14 @@ MRuby::Gem::Specification.new('mruby-scintilla-termbox2') do |spec|
   spec.authors = 'masahino'
   spec.add_dependency 'mruby-scintilla-base', github: 'masahino/mruby-scintilla-base'
   spec.add_dependency 'mruby-termbox2', github: 'masahino/mruby-termbox2'
-  spec.version = '5.6.8'
+  spec.version = '5.7.0'
 
   def spec.download_scintilla
     return if @scintilla_download_configured
 
     @scintilla_download_configured = true
     require 'open-uri'
-    scintilla_ver = '568'
+    scintilla_ver = '570'
     scintilla_url = "https://scintilla.org/scintilla#{scintilla_ver}.tgz"
     scintilla_termbox2_url = 'https://github.com/masahino/scintilla-termbox2'
     scintilla_build_root = "#{build_dir}/scintilla-#{scintilla_ver}/"
